@@ -21,7 +21,7 @@ repositories {
 
 dependencies {
     // This dependency is used by the application.
-    implementation(platform("org.http4k:http4k-bom:5.17.0.0"))
+    implementation(platform("org.http4k:http4k-bom:5.47.0.0"))
     implementation("org.http4k:http4k-htmx")
     implementation("org.http4k:http4k-template-handlebars") // Handlebars
 }
